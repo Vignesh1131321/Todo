@@ -1,10 +1,11 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
     content: [
-        // Ensure this points to your source code
-        './app/**/*.{js,tsx,ts,jsx}',
-        // If you use a `src` directory, add: './src/**/*.{js,tsx,ts,jsx}'
-        // Do the same with `components`, `hooks`, `styles`, or any other top-level directories
+        './app/**/*.{js,ts,jsx,tsx}',
+        './presentation/**/*.{js,ts,jsx,tsx}',
+        './domain/**/*.{js,ts,jsx,tsx}',
+        './data/**/*.{js,ts,jsx,tsx}',
+        // Add other folders as needed
     ],
     presets: [require("nativewind/preset")],
     theme: {

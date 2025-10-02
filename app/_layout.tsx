@@ -1,6 +1,6 @@
 import { Stack } from "expo-router";
-import { AuthProvider } from "../contexts/AuthContext";
-import "./globals.css";
+import { AuthProvider } from "../domain/Auth";
+import "../app/globals.css";
 
 export default function RootLayout() {
   return (
